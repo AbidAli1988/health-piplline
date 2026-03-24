@@ -205,3 +205,31 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# General python stuff
+__pycache__/
+.venv/
+.env
+*.env
+
+# Security - don't push these!
+secrets.py
+auth.json
+credentials.json
+
+# dbt stuff
+profiles.yml
+target/
+dbt_packages/
+
+# Airflow
+airflow.db
+airflow.cfg
+logs/
+
+# Data files (keep the repo light)
+*.csv
+*.parquet
+*.json
+
+
